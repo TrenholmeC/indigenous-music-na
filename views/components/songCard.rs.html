@@ -1,6 +1,6 @@
 @(cover: &str, title: &str, artist: &str, soundcloud: Option<&str>, youtube: Option<&str>, spotify: Option<&str>)
 <div style="display: flex; justify-content: flex-start; margin: 10px 0;">
-    <img src="@cover" style="height: 100px; width: 100px;">
+    <img src="@cover" style="height: 100px; width: 100px; object-fit: cover;">
     <div style="margin: 0 10px; width: 50%">
         <ul style="float: right; width: 100px">
             @if let Some(url) = soundcloud {
