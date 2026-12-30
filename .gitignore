@@ -1,0 +1,4 @@
+/target
+.rshtml
+.vscode
+Cargo.lock

@@ -1,0 +1,22 @@
+@(title: &str, content: impl View)
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>@title</title>
+</head>
+<body>
+    <nav style="height: 1.5rem; padding: 1rem; background: #f4f4f4; margin-bottom: 1rem;">
+        <strong>Indigenous Music of North America (IMNA)</strong> | <a href="/">Home</a>
+    </nav>
+    <main style="min-height: calc(100vh - 9rem)">
+        <p style="text-align: center;">IMNA is a work in progess, come back regularly to see the site evolve!</p>
+        @#content
+    </main>
+    <footer>
+        <nav style="height: 1.5rem; padding: 1rem; background: #f4f4f4; margin-bottom: 1rem;">
+            <strong>IMNA</strong> | <a href="/about">About</a>
+        </nav>
+    </footer>
+</body>
+</html>
