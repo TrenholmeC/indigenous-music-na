@@ -1,0 +1,10 @@
+@(cover: &str, artist: &str, bio: &str)
+<div style="display: flex; justify-content: flex-start; margin: 10px 0;">
+    <figure>
+        <img src="@cover" style="height: 250px; width: 250px; object-fit: cover;">
+        <figcaption>@artist</figcaption>
+    </figure>
+    <div style="margin: 0 10px; width: 50%">
+        <p>@bio</p>
+    </div>
+</div>

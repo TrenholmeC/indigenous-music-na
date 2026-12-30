@@ -16,6 +16,10 @@ struct HomeContent;
 #[view(path = "views/about.rs.html")]
 struct AboutContent;
 
+#[derive(View)]
+#[view(path = "views/artists.rs.html")]
+struct ArtistsContent;
+
 async fn index() -> impl IntoResponse {
     Page {
         title: "IMNA".to_string(),
@@ -30,11 +34,19 @@ async fn about() -> impl IntoResponse {
     }
 }
 
+async fn artists() -> impl IntoResponse {
+    Page {
+        title: "IMNA | Artists".to_string(),
+        content: ArtistsContent
+    }
+}
+
 #[tokio::main]
 async fn main() {
     let app = Router::new()
         .route("/", get(index))
         .route("/about", get(about))
+        .route("/artists", get(artists))
     ;
 
     let listener = tokio::net::TcpListener::bind("0.0.0.0:3000")
